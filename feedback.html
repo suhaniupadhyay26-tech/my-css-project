@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feedback form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Feedback Form</h1>
+    
+   <nav>
+<ul>
+<li><a href= "index.html">home</a></li>
+<li><a href= "profile.html">profile</a></li>
+<li><a href= "courses.html">courses</a></li>
+<li><a href= "feedback.html">feedback</a></li>
+<li><a href= "grades.html">grades</a></li>
+<li><a href= "contact.html">contact</a></li>
+</ul>
+    </nav>
+    </header>
+    <main>
+    <hr>
+     <form>
+    <h2>Share your feedback</h2> 
+    <p>please fill in the form below to share your thoughts about the courses and the portal.</p>
+   
+<label for="Name">Name</label><br>
+<input type="text" id="Name"><br>
+
+<label for="Email">Email</label><br>
+<input type="email" id="Email"><br>
+
+<label for="Phone">phone</label><br>
+<input type="tel" id="Phone"><br>
+
+<h3>Gender:</h3>
+<div class="gender">
+
+<input type="radio" id="male" name="gender">
+<label for="male">male</label>
+
+<input type="radio" id="female" name="gender">
+<label for="female">female</label>
+
+<input type="radio" id="other" name="gender">
+<label for="other">other</label><br><br>
+
+</div>
+
+
+<label for="course">select course:</label>
+<select id="course">
+<option>HTML & Web fundamentals</option>
+<option>CSS & web design</option>
+<option>DBMS</option>
+<option>computer fundamentals</option>
+</select><br><br>
+
+<label for="feedback">Your feedback:</label><br>
+<textarea id="feedback" rows="6" cols="40"></textarea><br><br>
+
+ 
+
+<label for="rating">Rate the portal:</label>
+<select id="rating">
+<option>1-verybad</option>
+<option>2-bad</option>
+<option>3-ok ok</option>
+<option>4-good</option>
+<option>5-excellent</option>
+</select><br><br>
+
+<input type="checkbox" id="subscribe" >
+<label for="subscribe">subscribe for updates</label>
+<br><br><div class="button">
+<button type="submit">submit</button>
+<button type="reset">reset</button></div>
+</form>
+</main>
+<hr>
+<footer>@ 2026 Student portal. All rights reserved.</footer>
+</body>
+</html>

@@ -1,0 +1,287 @@
+body {
+  background-color:rgb(66, 177, 171) ;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(1, 39, 36);
+  margin: 0;
+  padding:0 ;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+*{
+    box-sizing: border-box;
+}
+ 
+header {
+    text-align: center;
+    background-color: rgb(8, 117, 112);
+    color: rgb(152, 223, 245);
+    padding: 4px;
+}
+h1{
+    font-size: 40px;
+    color: rgb(8, 196, 196);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+p{
+    font-size: 15px;
+    line-height: 20px;
+    color: rgb(6, 58, 61);
+    
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background-color: rgb(2, 48, 42);
+
+}
+
+ nav li{
+    margin-left: 50px;
+}
+    
+nav a{
+    text-decoration: none;
+    color: rgb(240, 247, 247);
+    text-align: center;
+    padding: 5px;
+}
+nav a:hover {
+    background-color: rgb(1, 32, 32);
+    color:white;
+}
+a:hover{
+    color: rgb(8, 247, 247);
+}
+a:visited {
+    color: rgb(240, 182, 107);
+}
+a:active {
+    color: rgb(133, 155, 158);
+}
+main {
+    padding: 10px;
+    max-width: 900px;
+    margin:auto;
+}
+footer {
+    background-color: azure;
+    color: rgb(57, 115, 119);
+    text-align: left;
+    padding: 10px;
+    font-size: 10px;
+}
+
+img {
+    border-radius: 50%;
+    display: block;
+    margin:auto ;
+    border: 2px solid white ;
+    height : 170px ;
+    width : 150px;
+    object-fit: cover;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.profile  h2 {
+    font-size: 24px;
+    font-weight:bold;
+    color:rgb(0, 12, 12);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+h3{
+    font-size: 18px;
+    font-weight:bold;
+    color:rgb(0, 12, 12);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.profile p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+.profile  ul {
+    list-style-type: none;
+    padding-left: 10px;
+}
+
+.courses ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    align-items: center ;
+    flex-direction: row;
+}
+
+.courses  li {
+    display: flex;
+    flex-basis: 300px;
+    background-color: rgb(249, 252, 251);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 2px,solid,grey;
+    
+}
+
+.courses h2 {
+    margin-top: 0;
+}
+
+.courses p{
+    flex-grow: 1;
+}
+form {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background-color:white ;
+    border:2px solid black;
+    border-radius:50px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+ }
+
+ Input ,select,textarea {
+   
+    padding:10px;
+    border:2px solid black;
+    border-radius:5px;
+    font-size: 15px;
+    box-sizing: border-box;
+ }
+
+ button {
+    background-color: rgb(76, 168, 168);
+    color:rgb(11, 53, 56);
+    padding: 10px 30px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    
+ }
+ .button {
+    text-align: center;
+ }
+
+ input:focus, button:hover {
+    background-color:rgb(185, 213, 214) ;
+    border-color:rgb(2, 84, 87);
+    color:rgb(253, 252, 252);
+ }
+
+ table{
+    width:50%;
+    border-collapse: collapse;
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.2); 
+    margin: auto;
+ }
+
+ th ,td {
+    padding: 5px 10px;
+    text-align: center;
+    border : 2px  solid black;
+ }
+ th {
+    background-color: rgb(2, 48, 42);
+    color: white;
+}
+ tr:nth-child(even){
+    background-color: rgb(4, 77, 77);
+ }
+ tr:hover{
+    background-color:rgb(250, 253, 253);
+ }
+ 
+
+
+ @media (max-width: 768px) {
+      nav ul{ flex-direction: column;
+        align-items: center;
+        flex-wrap: wrap;
+
+    }
+    nav li {
+        margin:10px 5px;
+    }
+    .courses li {
+        flex-basis:100%;
+    }
+    h1{
+        font-size:30px;
+    }
+    p{
+        font-size:15px;
+    }
+    main{
+        padding : 15px;
+    }
+    form{
+        padding:15px;
+        border-radius:15px;
+    }
+    table{
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+ }
+
+
+ @media (max-width: 480px) {
+
+    nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav li {
+        margin: 8px 5px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .courses li {
+        flex-basis: 100%;
+    }
+
+    form {
+        width: 100%;
+        padding: 12px;
+        border-radius: 15px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+    }
+
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+}
